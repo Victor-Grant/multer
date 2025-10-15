@@ -5,7 +5,7 @@
   justify-content: center;
 }
 
-form {
+div {
   display: flex;
   flex-direction: column;
   gap: 5px;
